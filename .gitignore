@@ -1,0 +1,44 @@
+# ---- Keil MDK 编译产物 ----
+Objects/
+Listings/
+DebugConfig/
+*.uvgui.*
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.bak
+*.dep
+*.crf
+*.o
+*.obj
+*.axf
+*.htm
+*.lnp
+*.map
+*.sct
+*.lst
+*.plg
+*.scvd
+*.sdb
+*.elf
+*.hex
+*.bin
+
+# ---- IAR ----
+settings/
+*.ewd
+*.eww
+*.ewp
+*.identcache
+
+# ---- STM32CubeMX / CMake ----
+build/
+cmake-build-*/
+*.ioc.bak
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
